@@ -47,7 +47,3 @@ Use semantic colors only for actual states, with text or an accessible equivalen
 Use the common neutral surfaces for reading and working; maintain a recognizable teal shell or identity element and teal primary actions in every workspace. Use the companion for a secondary filled action, contextual marker, system identifier or decorative material highlight. Use sparse illumination only where it explains state or focus. The exact balance follows the screen's function, not a rigid percentage.
 
 Generated outputs include CSS, SCSS, JSON and JavaScript. Do not hand-edit generated files. Run `npm run build`, `npm run validate`, `npm run check` and `npm test` after changes. `npm run validate:release` rejects proposed and pending assignments.
-
----
-
-[Home](Home) · [Getting started](Getting-Started) · [Quality and conformance](Quality-and-Conformance)

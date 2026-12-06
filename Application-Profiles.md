@@ -72,6 +72,4 @@ These profiles translate one design language into domain-appropriate experiences
 5. Konstellation Light: enforce a lightweight reference budget and visual compatibility.
 6. Introduce procedural graphics only where measurable user benefit justifies complexity.
 
----
-
-[Home](Home) · [Getting started](Getting-Started) · [Quality and conformance](Quality-and-Conformance)
+See [Technology stack](Technology-Stack) for the baseline evidence and adoption matrix. The [Technology registry](Technology-Registry) governs recommendations separately from installed dependencies.

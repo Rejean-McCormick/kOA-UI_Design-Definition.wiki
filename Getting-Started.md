@@ -71,3 +71,5 @@ Edit `registry/appearance.json`, regenerate outputs and run the checks above. Do
 6. Pin and document the adopted version.
 
 Continue with the [Integration guide](Integration-Guide) for framework-specific examples.
+
+`npm run build` also generates `dist/technologies.json` and `dist/technology-catalog.md`. Edit `registry/technologies.json` to propose technology policy changes. See [Technology Registry](Technology-Registry) and [Technology Adoption Record](Technology-Adoption-Record).

@@ -28,6 +28,4 @@ Use actual app baselines rather than invented scores. Capture light/dark, compac
 
 This repository's automated tests do not certify WCAG conformance, actual composited contrast, browser/device coverage, performance or any existing application implementation. Those are consumer-level obligations.
 
----
-
-[Home](Home) · [Getting started](Getting-Started) · [Quality and conformance](Quality-and-Conformance)
+Technology validation checks policy vocabulary, unique IDs, target profiles, evidence shape, fallback and adoption gates, and generated catalog consistency. See [Progressive enhancement](Progressive-Enhancement) for consumer-level performance, feature detection and rollback gates.

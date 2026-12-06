@@ -73,7 +73,3 @@ Use movement to explain relationships, not to demand attention. Preserve object 
 **L2 — Spatial:** shared transitions, semantic zoom, SVG/Canvas visualization, physically plausible motion. Apply where the domain benefits.
 
 **L3 — Experimental:** WebGL/WebGPU, shader-based refraction, 3D/immersive spatial exploration, procedural light. Feature-detect, budget, offer L0/L1 fallbacks, and keep out of essential flows. Not required across all products.
-
----
-
-[Home](Home) · [Getting started](Getting-Started) · [Quality and conformance](Quality-and-Conformance)

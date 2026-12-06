@@ -89,6 +89,4 @@ Use native toolkits' styles or existing HTML templates. No migration to Qt, QML 
 
 Feature-detect optional APIs, keep no-effect alternatives, and test the actual browser and device targets. Avoid applying `will-change` or expensive blur globally.
 
----
-
-[Home](Home) · [Getting started](Getting-Started) · [Quality and conformance](Quality-and-Conformance)
+See [Rendering architecture](Rendering-Architecture), [Motion architecture](Motion-Architecture), [Spatial UI architecture](Spatial-UI-Architecture), [Digital materials](Digital-Materials) and [Progressive enhancement](Progressive-Enhancement) for detailed integration gates.

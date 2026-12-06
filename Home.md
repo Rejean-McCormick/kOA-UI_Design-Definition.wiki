@@ -54,6 +54,19 @@ Applications retain ownership of data, authorization, domain logic, workflows an
 - [Governance and releases](Governance-and-Releases)
 - [Quality and conformance](Quality-and-Conformance)
 
+- [Technology stack](Technology-Stack)
+- [Technology registry](Technology-Registry)
+- [Rendering architecture](Rendering-Architecture)
+- [Motion architecture](Motion-Architecture)
+- [Spatial UI architecture](Spatial-UI-Architecture)
+- [Digital materials](Digital-Materials)
+- [Progressive enhancement](Progressive-Enhancement)
+- [Technology adoption record](Technology-Adoption-Record)
+
+## Technology governance
+
+`registry/technologies.json` is the canonical policy inventory, independent of appearance. It distinguishes inherited observations from recommendations and experiments. Generated catalog entries specify targets, design purpose, fallback and adoption gates. No new frontend runtime dependencies are installed.
+
 ## Current status
 
-This wiki documents repository version **0.3.0**, a working reference implementation and proposed specification. Kin City mappings remain unverified; companion colors are proposed, not official. The release gate requires approved mappings. Existing applications have not been certified against the specification. Technology profiles reflect reviewed public material and must be revalidated before adoption.
+This wiki documents repository version **0.4.0**, a working reference implementation and proposed specification. Kin City mappings remain unverified; companion colors are proposed, not official. The release gate requires approved mappings. Existing applications have not been certified against the specification. Technology profiles reflect reviewed public material and must be revalidated before adoption.
