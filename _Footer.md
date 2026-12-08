@@ -1,1 +1,1 @@
-kOA Ambient UI · v0.4.0 · Framework-independent appearance and interaction contracts.
+kOA Facet · Selected visual design 0.8.0 · Integration package 0.9.3 · Central appearance authority.

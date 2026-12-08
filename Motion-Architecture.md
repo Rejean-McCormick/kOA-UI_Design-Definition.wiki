@@ -21,3 +21,4 @@ An action commits through the application. Only then does presentation reflect p
 Test rapid open/close, navigation during animation, interrupted drag, layout changes, reduced motion and keyboard-only operation. Record frame timing on a representative lower-powered device. Verify that a user can distinguish pending from confirmed state with animation disabled.
 
 References: [Svelte motion](https://svelte.dev/docs/svelte/svelte-motion), [Motion layout](https://motion.dev/docs/react-layout-animations), [View Transitions](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API).
+

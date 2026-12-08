@@ -18,3 +18,4 @@ Choose SVG first for accessible bounded graphs. Compare D3 (custom scales/layout
 Use deterministic real-domain fixtures at small, medium and maximum supported sizes; record device, browser, node/edge count, visible labels, render time, interaction latency, frame-time percentiles, memory, initialization cost and bundle delta. Compare against existing implementation, including keyboard navigation and reduced motion. Approve a new renderer only if it improves a measured workflow without compromising the semantic equivalent. The repository supplies policy, not performance claims or a renderer benchmark result.
 
 Reference: [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG), [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API), [WebGPU](https://www.w3.org/TR/webgpu/).
+

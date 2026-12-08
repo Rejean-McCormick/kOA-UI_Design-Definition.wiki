@@ -1,6 +1,10 @@
 # Governance and release policy
 
+> **December 7, 2026 update:** Facet 0.8.0 is the selected visual reference; package 0.9.4 adds shared workspaces. Consumer qualification and companion-color approval remain separate. See [Facet Shared Workspace Qualification](Facet-Shared-Workspace-Qualification). Dated evidence below retains its original scope.
+
 ## Authority
+
+Facet 0.8.0 is the owner-selected visual design (2026-12-06), recorded in `design-selection.json` and described in [Facet](Facet-Design). This is distinct from companion approval, consumer conformance and tag publication. Any visual replacement requires a subsequent owner decision. Historical research tokens are frozen evidence, not editable authorities.
 
 The kOA design maintainer is responsible for brand and companion color decisions. The exact identity of maintainers and reviewers is to be set by the repository owner. The registry is the only editable chromatic authority. Generated copies in consuming repositories must be pinned to a release or commit and updated through a controlled dependency change.
 

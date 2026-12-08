@@ -19,3 +19,4 @@ Stable `entityId`, `projectionId`, `selection`, `viewport` and `revision` are co
 Offer reset/fit, keyboard navigation, text/list equivalents, and non-gesture controls. A scene or graph must not trap focus. Experimental 3D uses the same semantic input as 2D and preserves an equivalent task path. No camera motion in reduced-motion mode unless essential and explicitly user-controlled.
 
 Pilot Orgo's queue/inspector continuity and Konstellation's projection switching; apply equivalent lightweight behavior in Light. Measure return-path success and selection preservation before expanding spatial effects.
+

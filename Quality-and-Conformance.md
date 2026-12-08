@@ -1,5 +1,9 @@
 # Quality and conformance
 
+## Reproduction on the supplied snapshot
+
+Run `npm run build` before `npm run check`, `npm run validate` and `npm test`. In the V10 isolated rerun (2026-12-08), build/check/validate passed; Node tests passed 56 of 57 after generation, with the remaining test failing on the absent historical PNG `labs/initkoa/baseline/desktop-light-01-home.png`. Documentation tests passed 12/12. This is an incomplete source-export qualification, not consumer certification. Restore the authentic missing evidence rather than weakening the test. See [Facet Shared Workspace Qualification](Facet-Shared-Workspace-Qualification).
+
 ## Automated checks included
 
 - All five required palette IDs exist; each entry has a valid companion approval status and density. Interface hosts are not palette entries.
@@ -10,6 +14,8 @@
 - Adapter tests cover the configuration contract, not the rendering of an installed Ant Design application.
 
 ## Consumer acceptance checklist
+
+Compare against the selected Facet reference, not the earlier experimental variants. Check the exact relationship model as well as graph appearance; decorative graph edges, axes or orbits fail acceptance.
 
 - [ ] Brand is visibly present in shell and primary actions in both modes.
 - [ ] System companion is derived exclusively from the approved registry release.

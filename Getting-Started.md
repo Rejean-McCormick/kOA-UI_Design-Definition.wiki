@@ -1,75 +1,48 @@
-# Getting started
+# Getting started — Facet
 
-## Prerequisites
+**Selected visual design: 0.8.0. Shared integration package: 0.9.4.** These are distinct decisions: a selected design is not a deployed consumer release. Use the central design repository; no consumer-specific palette or old laboratory overlay should replace the reference.
 
-Use Node.js 20 or newer for generation and testing. No npm dependencies or external assets are required by the reference package. Python 3 is needed for the included preview server command.
+## Local design and validation
 
-## Build and validate
+From the repository root with Node and Python available:
 
-From the main repository root:
-
-```sh
+```bash
 npm run build
 npm run validate
 npm run check
 npm test
+npm run lab
 ```
 
-Launch the browser preview:
+| Script | Actual declared action |
+|---|---|
+| `build` | Build appearance tokens, technology registry, style profiles, workspace compatibility |
+| `validate` | Validate those registries and workspace compatibility |
+| `check` | Check generated outputs against authority |
+| `test` | Node test runner (`tests/*.test.mjs`) |
+| `lab` | Start lab server; selected reference is the default entry |
+| `validate:release` | Separate release validation of appearance, technology and profile registries |
 
-```sh
-npm run preview
+`registry/appearance.json` owns color roles; `registry/style-profiles.json` owns reuse families and scope assignment; `registry/technologies.json` owns technology policy. Consumer dependencies and actual runtime qualification are independent. All five companion mappings remain proposed.
+
+## Local documentation projection
+
+Python 3.12 is the CI reference; install the pinned parser dependency only in the intended environment:
+
+```bash
+python -m pip install -r documentation/requirements.txt
+npm run docs:test
+npm run docs:preview
+npm run lab
 ```
 
-Open `http://localhost:8080/examples/`. The preview demonstrates shared surfaces, theme switching, registered system selection, contextual inspectors and opaque mode. It is not a live copy of any application.
+Open `http://127.0.0.1:8080/documentation/preview/` using the local server's actual URL. The preview uses the example Wiki, not the latest remote content. For a real local Wiki, use the `documentation/engine/build.py` invocation in [Facet Documentation](Facet-Documentation). Strict validation must succeed before publication. Wiki Markdown is editorial authority; generated site files are disposable projections.
 
-## Adopt the tokens
+## Choose the right consumer path
 
-Pin a repository revision or versioned artifact. Import the generated CSS, then the optional reference primitives. For example:
+- [Facet Design](Facet-Design) defines the selected visual behavior.
+- [Consumer Adoption](Consumer-Adoption) and [Ant Design Workspace Adoption](Antd-Workspace-Adoption) cover shared implementation.
+- [Facet Documentation](Facet-Documentation) covers independent Wiki sources and gated Pages publication.
+- [Design Lab](Design-Lab) retains historical experiments, not alternative production defaults.
 
-```html
-<link rel="stylesheet" href="dist/tokens.css">
-<link rel="stylesheet" href="adapters/primitives.css">
-<main class="koa-ui" data-koa-system="orgo" data-koa-theme="dark">
-  <section class="koa-panel koa-shell">
-    <h1>Operations</h1>
-    <button class="koa-button koa-primary">Open work item</button>
-    <button class="koa-button koa-companion">Explore context</button>
-  </section>
-</main>
-```
-
-Adjust asset paths to the consumer's deployment. Use semantic CSS variables rather than copying color values. A host interface without a system identity consumes the common brand, theme and foundational tokens directly. For non-web environments, consume `dist/tokens.json` using the native platform's theme mechanism.
-
-## Repository reference
-
-| Path | Purpose |
-| --- | --- |
-| `registry/appearance.json` | Editable appearance authority |
-| `scripts/build.mjs` | Generation and validation |
-| `dist/tokens.css` | Runtime CSS tokens |
-| `dist/tokens.scss` | Sass brand and companion map |
-| `dist/tokens.json` | Portable token data |
-| `dist/appearance.mjs` | JavaScript appearance resolution |
-| `dist/preview-data.js` | Browser preview data |
-| `adapters/primitives.css` | Reference UI primitives |
-| `adapters/antd.mjs` | Ant Design 5 adapter, where applicable |
-| `examples/` | Reference preview |
-| `tests/` | Automated checks |
-
-## Change an appearance decision
-
-Edit `registry/appearance.json`, regenerate outputs and run the checks above. Do not edit generated artifacts or create local palette authorities. Proposed colors may be previewed, but `npm run validate:release` must succeed before an approved release. See [Chromatic system](Chromatic-System) and [Governance and releases](Governance-and-Releases).
-
-## Recommended adoption order
-
-1. Inventory the consumer's actual UI stack, component surfaces and constraints.
-2. Apply shared tokens and verify baseline readability, focus and interaction.
-3. Establish screenshots and performance baselines in both appearance modes.
-4. Add restrained materials, contextual panels and motion only where they help.
-5. Check the consumer against [Quality and conformance](Quality-and-Conformance).
-6. Pin and document the adopted version.
-
-Continue with the [Integration guide](Integration-Guide) for framework-specific examples.
-
-`npm run build` also generates `dist/technologies.json` and `dist/technology-catalog.md`. Edit `registry/technologies.json` to propose technology policy changes. See [Technology Registry](Technology-Registry) and [Technology Adoption Record](Technology-Adoption-Record).
+Sources: `README.md`, `package.json`, `docs/facet-documentation.md`, `docs/antd-workspace-adoption.md`. The commands are source-declared, not a claim of current installation or test execution.

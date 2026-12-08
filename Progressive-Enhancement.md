@@ -22,3 +22,4 @@ Levels describe capability, not product maturity. Do not equate them with the pr
 6. Obtain application-owner approval before rollout; retain the previous pinned version for rollback. Remove failed experiments rather than keeping duplicate engines.
 
 The repository CI validates token and technology registries and generated outputs. It does not run or certify consumer applications. No added third-party frontend dependencies are installed by this design-system release.
+
