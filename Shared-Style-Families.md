@@ -1,5 +1,9 @@
 # Facet — shared style families
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** design-selection.json records Facet 0.8.0 selected for visual direction and integration package 0.9.4. Older 0.9.0 family documentation is historical contract context, not a newer package. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 **Selected identity: Facet 0.8.0. Repository integration release: 0.9.0.** This release introduces reuse contracts, not a new visual direction. The source of truth for membership and inheritance is `registry/style-profiles.json`. The sole color authority remains `registry/appearance.json`; family membership never creates a palette.
 
 ## Reuse hierarchy

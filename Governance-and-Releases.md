@@ -1,5 +1,9 @@
 # Governance and release policy
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The consumer-review source reads immediate child root facet-consumer.json declarations, validates central registry/selection and consumer declarations, and reports issues. A declaration is not deployment qualification. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** Facet 0.8.0 is the selected visual reference; package 0.9.4 adds shared workspaces. Consumer qualification and companion-color approval remain separate. See [Facet Shared Workspace Qualification](Facet-Shared-Workspace-Qualification). Dated evidence below retains its original scope.
 
 ## Authority

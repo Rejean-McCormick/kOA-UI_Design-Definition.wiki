@@ -1,5 +1,9 @@
 # Consumer adoption and source cohorts
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** registry/appearance.json is the color authority, and registry/style-profiles.json owns membership and inheritance. Scoped .koa-facet primitives are reused through bounded adapters; host navigation, business state and permissions stay with applications. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Design Facet 0.8.0 remains selected. The 0.9.1 cohort review is historical. The owner source documents integration release 0.9.4 with source candidates for Konnaxion and Koali Spaces using a shared typed Ant Design adapter. These are source integrations, not runtime conformance.
 
 | Repository | Cohort | Declared dependencies |

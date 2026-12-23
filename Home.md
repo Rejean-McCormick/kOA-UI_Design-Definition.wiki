@@ -1,5 +1,11 @@
 # kOA Facet — Official design
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The registry-backed shared style and consumer review remain distinct from visual selection or consumer deployment.
+>
+> **Version/scope: ** Facet selected visual 0.8.0; repository integration 0.9.4. See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** Facet 0.8.0 is the selected visual reference; package 0.9.4 adds shared workspaces, including compatibility overlays 0.9.4.1 and 0.9.4.2. Consumer qualification and companion-color approval remain separate.
 
 - [Facet Shared Workspace Qualification](Facet-Shared-Workspace-Qualification)
